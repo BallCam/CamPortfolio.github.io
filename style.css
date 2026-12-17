@@ -367,6 +367,88 @@ p {
   transition: transform 200ms ease, box-shadow 200ms ease;
 }
 
+.mobile-risks-card {
+  position: relative;
+  grid-column: 1 / -1;
+}
+
+.mobile-risks-card > .project-number {
+  top: 26px;
+  right: 28px;
+  left: auto;
+  border-color: rgba(52, 77, 66, 0.18);
+  background: var(--sage-pale);
+  color: var(--forest);
+}
+
+.mobile-risks-card .project-info {
+  padding: clamp(26px, 4vw, 46px);
+}
+
+.mobile-risks-card .project-info > p:not(.project-type) {
+  min-height: 0;
+  max-width: 860px;
+}
+
+.mobile-risks-gallery-group {
+  margin-top: 32px;
+}
+
+.mobile-risks-gallery-group h4 {
+  margin-bottom: 13px;
+  color: var(--forest);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.mobile-risks-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.mobile-risks-gallery figure {
+  min-width: 0;
+  margin: 0;
+  padding: 8px;
+  overflow: hidden;
+  border: 1px solid #e4e4dd;
+  border-radius: 4px;
+  background: #f4f5f4;
+}
+
+.gallery-preview {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: 2px;
+  background: var(--white);
+  cursor: zoom-in;
+}
+
+.gallery-preview img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 220ms ease;
+}
+
+.gallery-preview:hover img {
+  transform: scale(1.035);
+}
+
+.mobile-risks-gallery figcaption {
+  padding: 8px 3px 1px;
+  color: var(--muted);
+  font-size: 0.76rem;
+  line-height: 1.45;
+}
+
 .project-card:hover {
   box-shadow: var(--shadow);
   transform: translateY(-4px);
@@ -385,39 +467,6 @@ p {
   height: 100%;
   object-fit: cover;
   transition: transform 350ms ease;
-}
-
-.mobile-risks-gallery {
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
-  align-items: stretch;
-  gap: 10px;
-  padding: 14px;
-  background: #e8eef5;
-}
-
-.mobile-risks-gallery figure {
-  display: grid;
-  min-width: 0;
-  grid-template-rows: minmax(0, 1fr) auto;
-  margin: 0;
-  padding: 7px;
-  overflow: hidden;
-  border-radius: 4px;
-  background: var(--white);
-}
-
-.mobile-risks-gallery figure img {
-  min-height: 0;
-  object-fit: contain;
-}
-
-.mobile-risks-gallery figcaption {
-  padding: 5px 3px 1px;
-  color: var(--muted);
-  font-size: 0.65rem;
-  font-weight: 650;
-  line-height: 1.3;
 }
 
 .project-card:hover .project-image img {
@@ -960,6 +1009,10 @@ p {
     grid-template-columns: 1fr 1fr;
   }
 
+  .mobile-risks-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .research-heading {
     grid-column: 1 / -1;
   }
@@ -1064,6 +1117,36 @@ p {
     height: 58vw;
   }
 
+  .mobile-risks-card {
+    grid-column: auto;
+  }
+
+  .mobile-risks-card .project-info {
+    padding: 25px 22px;
+  }
+
+  .mobile-risks-card > .project-number {
+    top: 20px;
+    right: 20px;
+  }
+
+  .mobile-risks-gallery-group {
+    margin-top: 26px;
+  }
+
+  .mobile-risks-gallery {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+
+  .mobile-risks-gallery figure {
+    padding: 7px;
+  }
+
+  .mobile-risks-gallery figcaption {
+    font-size: 0.72rem;
+  }
+
   .project-card-featured .project-info {
     padding: 25px;
   }
@@ -1072,22 +1155,6 @@ p {
     height: 58vw;
     min-height: 205px;
     max-height: 310px;
-  }
-
-  .mobile-risks-gallery {
-    height: 58vw;
-    min-height: 205px;
-    max-height: 310px;
-    gap: 7px;
-    padding: 9px;
-  }
-
-  .mobile-risks-gallery figure {
-    padding: 5px;
-  }
-
-  .mobile-risks-gallery figcaption {
-    font-size: 0.6rem;
   }
 
   .project-info {

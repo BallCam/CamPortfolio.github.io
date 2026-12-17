@@ -53,22 +53,79 @@
       </div>
 
       <div class="projects-grid">
-        <article class="project-card">
-          <div class="project-image mobile-risks-gallery">
-            <figure>
-              <img src="Pictures/Mobile-Risks-Slide-14.png" alt="Survey findings: 87.5% filled out the form before walking the area, and 88.2% spent at least five minutes typing" loading="lazy" />
-              <figcaption>Survey findings</figcaption>
-            </figure>
-            <figure>
-              <img src="Pictures/Mobile-Risks-Prototype-Form.png" alt="Mobile safety-report prototype showing the site and project form step" loading="lazy" />
-              <figcaption>Prototype · Site and project</figcaption>
-            </figure>
-            <span class="project-number">01</span>
-          </div>
+        <article class="project-card mobile-risks-card">
+          <span class="project-number">01</span>
           <div class="project-info">
             <p class="project-type">Georgia Tech · Research methods</p>
             <h3>Mobile Risks</h3>
-            <p>A semester-long mixed-methods study of daily field-safety reporting for data-center crews and off-site safety managers, completed with Team Majestic.</p>
+            <p>A semester-long mixed-methods study of daily field-safety reporting at data-center sites. Our team combined cognitive walkthroughs, a field-lead focus group, safety-manager interviews, and an anonymous survey, then synthesized 358 participant-tagged notes into design needs.</p>
+            <p>R3 carried those findings into individual sketches, team wireframes, feedback sessions, and a mid-fidelity interactive prototype. These snapshots show both the research behind the design and how it evolved.</p>
+
+            <section class="mobile-risks-gallery-group" aria-labelledby="mobile-risks-research-heading">
+              <h4 id="mobile-risks-research-heading">Research &amp; synthesis</h4>
+              <div class="mobile-risks-gallery">
+                <figure>
+                  <button class="gallery-preview" type="button" data-preview="Pictures/Mobile-Risks-Research-Cognitive-Walkthrough.png" data-kind="image" data-title="Cognitive walkthrough with Georgia Tech safety experts" aria-label="Enlarge cognitive walkthrough findings">
+                    <img src="Pictures/Mobile-Risks-Research-Cognitive-Walkthrough.png" alt="" loading="lazy" />
+                  </button>
+                  <figcaption>Cognitive walkthrough · 3 safety experts</figcaption>
+                </figure>
+                <figure>
+                  <button class="gallery-preview" type="button" data-preview="Pictures/Mobile-Risks-Research-Focus-Group.png" data-kind="image" data-title="Field-lead focus group findings" aria-label="Enlarge field-lead focus group findings">
+                    <img src="Pictures/Mobile-Risks-Research-Focus-Group.png" alt="" loading="lazy" />
+                  </button>
+                  <figcaption>Field-lead focus group · reporting routines</figcaption>
+                </figure>
+                <figure>
+                  <button class="gallery-preview" type="button" data-preview="Pictures/Mobile-Risks-Research-Interview-Analysis.png" data-kind="image" data-title="Safety manager interview analysis" aria-label="Enlarge safety manager interview analysis">
+                    <img src="Pictures/Mobile-Risks-Research-Interview-Analysis.png" alt="" loading="lazy" />
+                  </button>
+                  <figcaption>Safety manager interviews · coded themes</figcaption>
+                </figure>
+                <figure>
+                  <button class="gallery-preview" type="button" data-preview="Pictures/Mobile-Risks-Slide-14.png" data-kind="image" data-title="Mobile Risks survey findings" aria-label="Enlarge survey findings">
+                    <img src="Pictures/Mobile-Risks-Slide-14.png" alt="" loading="lazy" />
+                  </button>
+                  <figcaption>Anonymous survey · 17 responses</figcaption>
+                </figure>
+                <figure>
+                  <button class="gallery-preview" type="button" data-preview="Pictures/Mobile-Risks-Research-Evidence-Comparison.png" data-kind="image" data-title="Where the evidence from field leads and safety managers converged" aria-label="Enlarge cross-method evidence comparison">
+                    <img src="Pictures/Mobile-Risks-Research-Evidence-Comparison.png" alt="" loading="lazy" />
+                  </button>
+                  <figcaption>Affinity map · needs across roles</figcaption>
+                </figure>
+              </div>
+            </section>
+
+            <section class="mobile-risks-gallery-group" aria-labelledby="mobile-risks-design-heading">
+              <h4 id="mobile-risks-design-heading">From sketches to prototype</h4>
+              <div class="mobile-risks-gallery">
+                <figure>
+                  <button class="gallery-preview" type="button" data-preview="Pictures/Mobile-Risks-Design-Initial-Sketches-2.png" data-kind="image" data-title="Cameron's initial Mobile Risks sketches" aria-label="Enlarge Cameron's initial sketches">
+                    <img src="Pictures/Mobile-Risks-Design-Initial-Sketches-2.png" alt="" loading="lazy" />
+                  </button>
+                  <figcaption>Early concept sketches · Cameron</figcaption>
+                </figure>
+                <figure>
+                  <button class="gallery-preview" type="button" data-preview="Pictures/Mobile-Risks-Design-Wireframes.png" data-kind="image" data-title="Mobile Risks team wireframes" aria-label="Enlarge the team wireframes">
+                    <img src="Pictures/Mobile-Risks-Design-Wireframes.png" alt="" loading="lazy" />
+                  </button>
+                  <figcaption>Team wireframes · flows combined</figcaption>
+                </figure>
+                <figure>
+                  <button class="gallery-preview" type="button" data-preview="Pictures/Mobile-Risks-Design-Mid-Fidelity-Prototype.png" data-kind="image" data-title="Mobile Risks mid-fidelity interactive prototype" aria-label="Enlarge the mid-fidelity prototype screens">
+                    <img src="Pictures/Mobile-Risks-Design-Mid-Fidelity-Prototype.png" alt="" loading="lazy" />
+                  </button>
+                  <figcaption>Mid-fidelity prototype · key mobile screens</figcaption>
+                </figure>
+                <figure>
+                  <button class="gallery-preview" type="button" data-preview="Pictures/Mobile-Risks-Prototype-Form.png" data-kind="image" data-title="Site safety form prototype, site and project step" aria-label="Enlarge the site safety form prototype">
+                    <img src="Pictures/Mobile-Risks-Prototype-Form.png" alt="" loading="lazy" />
+                  </button>
+                  <figcaption>Site safety form · prototype screen capture</figcaption>
+                </figure>
+              </div>
+            </section>
           </div>
         </article>
 
@@ -344,7 +401,7 @@
     const pdfViewer = document.querySelector('.dialog-pdf');
     const imageViewer = document.querySelector('.dialog-image');
 
-    document.querySelectorAll('.preview-button').forEach((button) => {
+    document.querySelectorAll('.preview-button, .gallery-preview').forEach((button) => {
       button.addEventListener('click', () => {
         const file = button.dataset.preview;
         const kind = button.dataset.kind;
