@@ -387,6 +387,39 @@ p {
   transition: transform 350ms ease;
 }
 
+.mobile-risks-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.65fr);
+  align-items: stretch;
+  gap: 10px;
+  padding: 14px;
+  background: #e8eef5;
+}
+
+.mobile-risks-gallery figure {
+  display: grid;
+  min-width: 0;
+  grid-template-rows: minmax(0, 1fr) auto;
+  margin: 0;
+  padding: 7px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--white);
+}
+
+.mobile-risks-gallery figure img {
+  min-height: 0;
+  object-fit: contain;
+}
+
+.mobile-risks-gallery figcaption {
+  padding: 5px 3px 1px;
+  color: var(--muted);
+  font-size: 0.65rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+
 .project-card:hover .project-image img {
   transform: scale(1.025);
 }
@@ -1039,6 +1072,22 @@ p {
     height: 58vw;
     min-height: 205px;
     max-height: 310px;
+  }
+
+  .mobile-risks-gallery {
+    height: 58vw;
+    min-height: 205px;
+    max-height: 310px;
+    gap: 7px;
+    padding: 9px;
+  }
+
+  .mobile-risks-gallery figure {
+    padding: 5px;
+  }
+
+  .mobile-risks-gallery figcaption {
+    font-size: 0.6rem;
   }
 
   .project-info {
